@@ -1,0 +1,11 @@
+# restart_nginx.yml
+@"
+- name: Restart Nginx service
+  hosts: localhost
+  become: yes
+  tasks:
+    - name: Restart nginx
+      service:
+        name: nginx
+        state: restarted
+"@ | Out-File -Encoding utf8 ansible\restart_nginx.yml

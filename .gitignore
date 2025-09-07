@@ -1,0 +1,36 @@
+# Python cache & environment
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.env
+*.venv
+
+# Flask logs
+webhook/webhook.log
+
+# Ansible cache & temporary files
+*.retry
+*.log
+ansible/.vault_pass.txt
+
+# Prometheus data
+prometheus/data/
+prometheus/*.db
+prometheus/*.wal
+
+# Alertmanager data
+alertmanager/data/
+alertmanager/*.db
+
+# Shell scripts temp files
+*.swp
+*.tmp
+*.bak
+
+# VS Code settings
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
